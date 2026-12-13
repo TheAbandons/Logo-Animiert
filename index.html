@@ -2,6 +2,7 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Logo</title>
     <style>
         html, body {
@@ -9,25 +10,36 @@
             padding: 0;
             width: 100%;
             height: 100%;
+            overflow: hidden;
+            background: transparent;
         }
+
         body {
             display: flex;
             justify-content: center;
             align-items: center;
-            overflow: hidden;
         }
+
         video {
             width: 100%;
             height: 100%;
             object-fit: contain;
             display: block;
+            pointer-events: none;
+            user-select: none;
+            -webkit-user-select: none;
         }
     </style>
 </head>
-<body>
-    <video autoplay muted loop playsinline>
+<body oncontextmenu="return false;">
+
+    <video autoplay muted loop playsinline
+           disablePictureInPicture
+           disableRemotePlayback
+           controlslist="nodownload noplaybackrate nofullscreen">
         <source src="The Abandons Logo Aby The Ghost Animiert.mp4" type="video/mp4">
-        Dein Browser unterstützt dieses Animierte Logo nicht.
+        Dein Browser unterstützt dieses animierte Logo nicht.
     </video>
+
 </body>
 </html>
